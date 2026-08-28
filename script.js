@@ -2,28 +2,28 @@ const cards = [
     {
         number: "01",
         name: "Lovers Lake",
-        image: "lovers-lake.jpeg",
+        image: "images/lovers-lake.jpeg",
         description:
             "This place is known as the lovers lake but honestly with a view like this not sure how often lovebirds will come here. A campus spot where romance meets questionable quality water."
     },
     {
         number: "02",
         name: "Running Track",
-        image: "running-track.jpeg",
+        image: "images/running-track.jpeg",
         description:
             "Technically a recreation spot. Emotionally? Absolutely not. Five laps of this track during summer PE classes were enough to make me never want to see it again.😭"
     },
     {
         number: "03",
         name: "Admin Block",
-        image: "admin-block.jpeg",
+        image: "images/admin-block.jpeg",
         description:
             "Honestly, my favourite spot on the whole campus. there's just something about this place that just screams NSUT."
     },
     {
         number: "04",
         name: "APJ Washroom",
-        image: "apj-washroom.jpeg",
+        image: "images/apj-washroom.jpeg",
         description:
         "The only genuinely good washroom on the whole campus. I posted this on my Insta story and people literally asked which mall I was in 😂✌️"
     }
